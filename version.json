@@ -1,6 +1,6 @@
 {
- "versionCode": 15,
- "versionName": "1.0.15",
- "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-updates/gold-shop-1.0.15.apk",
- "note": "تصليح حفظ البيانات، تحديث البيانات، فحص التحديث من الإعدادات، فهرس الفواتير، التاريخ الكامل."
+ "versionCode": 16,
+ "versionName": "1.0.16",
+ "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-updates/gold-shop-1.0.16.apk",
+ "note": "تصليح سطر السداد في ورقة اليوم، فتح الشاشات باللينك المباشر، وتصليح حفظ البيانات والتاريخ الكامل وفهرس الفواتير وتحديث البيانات وفحص التحديث."
 }
