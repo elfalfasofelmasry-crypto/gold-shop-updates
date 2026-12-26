@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.31",
-  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.31.apk",
-  "note": "اسم الزبون على الفاتورة بقى أكبر، ولو الاسم طويل بيتصغّر لوحده عشان يدخل بين اللافتتين."
+  "versionCode": 42,
+  "versionName": "1.0.42",
+  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.42.apk",
+  "note": "كل الأرقام بقت بتقرا الجرد، اليومية والكاشات بيعرضوا حركة النهاردة بس، حذف الزبون بقى بيمسح فعلاً، وتعديل الاسم والحذف من قايمة الزباين."
 }
