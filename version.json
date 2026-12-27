@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.43",
-  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.43.apk",
-  "note": "الفاتورة بقت تطبع الأقسام اللي فيها حركة بس: مبيعات، مشتريات، ديون. وورقة الحجز بقى ملخصها زي ملخص الفاتورة، والفوتر زي فوتر الفاتورة."
+  "versionCode": 44,
+  "versionName": "1.0.44",
+  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.44.apk",
+  "note": "تصحيح حساب الجرام: سطور الدهب في اليومية بقت بتتحسب بعيار 21 قبل الجمع، فالجرام 24 مش بيتحسب جرام 21."
 }
