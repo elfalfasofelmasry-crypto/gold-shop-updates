@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.44",
-  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.44.apk",
-  "note": "تصحيح حساب الجرام: سطور الدهب في اليومية بقت بتتحسب بعيار 21 قبل الجمع، فالجرام 24 مش بيتحسب جرام 21."
+  "versionCode": 45,
+  "versionName": "1.0.45",
+  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.45.apk",
+  "note": "الصور بقت تطبع في الفاتورة، والخصم بقى (إجمالي البيع − إجمالي الشراء) − المتفق عليه."
 }
