@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.42",
-  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.42.apk",
-  "note": "كل الأرقام بقت بتقرا الجرد، اليومية والكاشات بيعرضوا حركة النهاردة بس، حذف الزبون بقى بيمسح فعلاً، وتعديل الاسم والحذف من قايمة الزباين."
+  "versionCode": 43,
+  "versionName": "1.0.43",
+  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.43.apk",
+  "note": "الفاتورة بقت تطبع الأقسام اللي فيها حركة بس: مبيعات، مشتريات، ديون. وورقة الحجز بقى ملخصها زي ملخص الفاتورة، والفوتر زي فوتر الفاتورة."
 }
