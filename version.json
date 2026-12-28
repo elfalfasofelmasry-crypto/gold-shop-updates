@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.45",
-  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.45.apk",
-  "note": "الصور بقت تطبع في الفاتورة، والخصم بقى (إجمالي البيع − إجمالي الشراء) − المتفق عليه."
+  "versionCode": 46,
+  "versionName": "1.0.46",
+  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.46.apk",
+  "note": "الفاتورة المطبوعة اتظبطت: عناوين الوزن (جرام / ملى)، وصافي المبلغ، واسم العميل ورقم الموبايل، ورقم الفاتورة بقى ظاهر على الورقة."
 }
