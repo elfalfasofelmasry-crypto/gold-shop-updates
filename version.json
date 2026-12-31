@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.50",
-  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.50.apk",
-  "note": "بداية اليوم في شاشة النهاردة بقت إقفال امبارح زي اليومية."
+  "versionCode": 51,
+  "versionName": "1.0.51",
+  "apk": "https://elfalfasofelmasry-crypto.github.io/gold-shop-preview/gold-shop-1.0.51.apk",
+  "note": "تصليح رصيد الخزنة: الحجز اللي فلوسه اتقبضت على حساب تاني مكانش بيتحسب على الخزنة. ورقة الحجز بقت زي الفاتورة، وورقة اليومية ورقتين بحد أقصى وبأرقام يومها."
 }
